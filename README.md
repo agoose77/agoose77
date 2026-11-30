@@ -31,9 +31,9 @@ Here are some ideas to get you started:
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#987](https://github.com/jupyter-book/myst-theme/pull/987#issuecomment-7240326460) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
-2. ❌ Closed PR [#842](https://github.com/jupyter-book/myst-theme/pull/842) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
-3. 🗣 Commented on [#842](https://github.com/jupyter-book/myst-theme/pull/842#issuecomment-7229615969) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
-4. 🚀 Published release [v0.0.0](https://github.com/myst-contrib/anywidget-children-extension/releases/tag/v0.0.0) in [myst-contrib/anywidget-children-extension](https://github.com/myst-contrib/anywidget-children-extension)
-5. 🗣 Commented on [#987](https://github.com/jupyter-book/myst-theme/pull/987#issuecomment-7225198113) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
+1. ❗ Opened issue [#9576](https://github.com/2i2c-org/infrastructure/issues/9576) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+2. 🗣 Commented on [#987](https://github.com/jupyter-book/myst-theme/pull/987#issuecomment-7240326460) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
+3. ❌ Closed PR [#842](https://github.com/jupyter-book/myst-theme/pull/842) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
+4. 🗣 Commented on [#842](https://github.com/jupyter-book/myst-theme/pull/842#issuecomment-7229615969) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
+5. 🚀 Published release [v0.0.0](https://github.com/myst-contrib/anywidget-children-extension/releases/tag/v0.0.0) in [myst-contrib/anywidget-children-extension](https://github.com/myst-contrib/anywidget-children-extension)
 <!--END_SECTION:activity-->
