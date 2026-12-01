@@ -31,9 +31,9 @@ Here are some ideas to get you started:
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1012](https://github.com/jupyter-book/myst-theme/issues/1012#issuecomment-7291235477) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
-2. 💪 Opened PR [#1015](https://github.com/jupyter-book/myst-theme/pull/1015) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
-3. 🎉 Merged PR [#987](https://github.com/jupyter-book/myst-theme/pull/987) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
-4. 🔒 Closed issue [#9576](https://github.com/2i2c-org/infrastructure/issues/9576) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-5. ❗ Opened issue [#9576](https://github.com/2i2c-org/infrastructure/issues/9576) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+1. 🗣 Commented on [#15](https://github.com/2i2c-org/binderbot/issues/15#issuecomment-7316145039) in [2i2c-org/binderbot](https://github.com/2i2c-org/binderbot)
+2. 🎉 Merged PR [#9592](https://github.com/2i2c-org/infrastructure/pull/9592) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+3. 🗣 Commented on [#9575](https://github.com/2i2c-org/infrastructure/issues/9575#issuecomment-7314613483) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+4. 🔒 Closed issue [#9575](https://github.com/2i2c-org/infrastructure/issues/9575) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+5. 💪 Opened PR [#9592](https://github.com/2i2c-org/infrastructure/pull/9592) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
 <!--END_SECTION:activity-->
