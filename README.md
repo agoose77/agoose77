@@ -31,9 +31,9 @@ Here are some ideas to get you started:
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#15](https://github.com/2i2c-org/binderbot/issues/15#issuecomment-7316145039) in [2i2c-org/binderbot](https://github.com/2i2c-org/binderbot)
-2. 🎉 Merged PR [#9592](https://github.com/2i2c-org/infrastructure/pull/9592) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-3. 🗣 Commented on [#9575](https://github.com/2i2c-org/infrastructure/issues/9575#issuecomment-7314613483) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-4. 🔒 Closed issue [#9575](https://github.com/2i2c-org/infrastructure/issues/9575) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-5. 💪 Opened PR [#9592](https://github.com/2i2c-org/infrastructure/pull/9592) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+1. 🎉 Merged PR [#9587](https://github.com/2i2c-org/infrastructure/pull/9587) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+2. 🎉 Merged PR [#1017](https://github.com/jupyter-book/myst-theme/pull/1017) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
+3. 💪 Opened PR [#1017](https://github.com/jupyter-book/myst-theme/pull/1017) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
+4. 🗣 Commented on [#1016](https://github.com/jupyter-book/myst-theme/issues/1016#issuecomment-7323911296) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
+5. 🗣 Commented on [#15](https://github.com/2i2c-org/binderbot/issues/15#issuecomment-7316145039) in [2i2c-org/binderbot](https://github.com/2i2c-org/binderbot)
 <!--END_SECTION:activity-->
