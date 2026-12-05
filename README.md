@@ -31,9 +31,9 @@ Here are some ideas to get you started:
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned issue [#9613](https://github.com/2i2c-org/infrastructure/issues/9613) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-2. ❗ Opened issue [#9613](https://github.com/2i2c-org/infrastructure/issues/9613) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-3. 🎉 Merged PR [#1018](https://github.com/jupyter-book/myst-theme/pull/1018) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
-4. 💪 Opened PR [#1028](https://github.com/jupyter-book/myst-theme/pull/1028) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
-5. ❗ Opened issue [#1027](https://github.com/jupyter-book/myst-theme/issues/1027) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
+1. ❗ Opened issue [#1029](https://github.com/jupyter-book/myst-theme/issues/1029) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
+2. ❗ Opened issue [#2697](https://github.com/jupyter-book/jupyter-book/issues/2697) in [jupyter-book/jupyter-book](https://github.com/jupyter-book/jupyter-book)
+3. 🔒 Closed issue [#1027](https://github.com/jupyter-book/myst-theme/issues/1027) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
+4. 🎉 Merged PR [#1028](https://github.com/jupyter-book/myst-theme/pull/1028) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
+5. ℹ️ Assigned issue [#9613](https://github.com/2i2c-org/infrastructure/issues/9613) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
 <!--END_SECTION:activity-->
