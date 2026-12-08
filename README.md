@@ -31,9 +31,9 @@ Here are some ideas to get you started:
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1031](https://github.com/jupyter-book/myst-theme/pull/1031#issuecomment-7493401515) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
-2. 🗣 Commented on [#1030](https://github.com/jupyter-book/myst-theme/pull/1030#issuecomment-7439354027) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
-3. 💪 Opened PR [#1031](https://github.com/jupyter-book/myst-theme/pull/1031) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
-4. ❗ Opened issue [#1029](https://github.com/jupyter-book/myst-theme/issues/1029) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
-5. ❗ Opened issue [#2697](https://github.com/jupyter-book/jupyter-book/issues/2697) in [jupyter-book/jupyter-book](https://github.com/jupyter-book/jupyter-book)
+1. 💪 Opened PR [#1032](https://github.com/jupyter-book/myst-theme/pull/1032) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
+2. 🎉 Merged PR [#1031](https://github.com/jupyter-book/myst-theme/pull/1031) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
+3. 🗣 Commented on [#1031](https://github.com/jupyter-book/myst-theme/pull/1031#issuecomment-7493401515) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
+4. 🗣 Commented on [#1030](https://github.com/jupyter-book/myst-theme/pull/1030#issuecomment-7439354027) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
+5. 💪 Opened PR [#1031](https://github.com/jupyter-book/myst-theme/pull/1031) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
 <!--END_SECTION:activity-->
