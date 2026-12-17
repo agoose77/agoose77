@@ -31,9 +31,9 @@ Here are some ideas to get you started:
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#9648](https://github.com/2i2c-org/infrastructure/pull/9648) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-2. 💪 Opened PR [#9647](https://github.com/2i2c-org/infrastructure/pull/9647) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-3. 🎉 Merged PR [#9644](https://github.com/2i2c-org/infrastructure/pull/9644) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-4. 🗣 Commented on [#9644](https://github.com/2i2c-org/infrastructure/pull/9644#issuecomment-7803810104) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-5. 🗣 Commented on [#9317](https://github.com/2i2c-org/infrastructure/issues/9317#issuecomment-7803419946) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+1. 🗣 Commented on [#9648](https://github.com/2i2c-org/infrastructure/pull/9648#issuecomment-7816405769) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+2. 🎉 Merged PR [#9647](https://github.com/2i2c-org/infrastructure/pull/9647) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+3. 💪 Opened PR [#9648](https://github.com/2i2c-org/infrastructure/pull/9648) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+4. 💪 Opened PR [#9647](https://github.com/2i2c-org/infrastructure/pull/9647) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+5. 🎉 Merged PR [#9644](https://github.com/2i2c-org/infrastructure/pull/9644) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
 <!--END_SECTION:activity-->
