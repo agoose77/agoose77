@@ -31,9 +31,9 @@ Here are some ideas to get you started:
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#9648](https://github.com/2i2c-org/infrastructure/pull/9648#issuecomment-7816405769) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-2. 🎉 Merged PR [#9647](https://github.com/2i2c-org/infrastructure/pull/9647) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-3. 💪 Opened PR [#9648](https://github.com/2i2c-org/infrastructure/pull/9648) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-4. 💪 Opened PR [#9647](https://github.com/2i2c-org/infrastructure/pull/9647) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
-5. 🎉 Merged PR [#9644](https://github.com/2i2c-org/infrastructure/pull/9644) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+1. 💪 Opened PR [#1041](https://github.com/jupyter-book/myst-theme/pull/1041) in [jupyter-book/myst-theme](https://github.com/jupyter-book/myst-theme)
+2. 🗣 Commented on [#9648](https://github.com/2i2c-org/infrastructure/pull/9648#issuecomment-7816405769) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+3. 🎉 Merged PR [#9647](https://github.com/2i2c-org/infrastructure/pull/9647) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+4. 💪 Opened PR [#9648](https://github.com/2i2c-org/infrastructure/pull/9648) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
+5. 💪 Opened PR [#9647](https://github.com/2i2c-org/infrastructure/pull/9647) in [2i2c-org/infrastructure](https://github.com/2i2c-org/infrastructure)
 <!--END_SECTION:activity-->
